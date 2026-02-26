@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía 2026: Las Mejores Webcams en Vivo para Adultos Hispanohablantes</title>
+    <style>
+        :root {
+            --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --secondary-gradient: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            --dark-gradient: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            --accent: #ff6b6b;
+            --text-dark: #2c3e50;
+            --text-light: #7f8c8d;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            line-height: 1.8;
+            color: var(--text-dark);
+            background: var(--dark-gradient);
+            overflow-x: hidden;
+        }
+
+        .hero {
+            min-height: 100vh;
+            background: var(--primary-gradient);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+            padding: 0 20px;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            background: linear-gradient(45deg, #fff, rgba(255,255,255,0.8));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-subtitle {
+            font-size: 1.4rem;
+            margin-bottom: 2.5rem;
+            opacity: 0.95;
+        }
+
+        .main-cta {
+            display: inline-block;
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(20px);
+            color: white;
+            padding: 20px 50px;
+            font-size: 1.3rem;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 50px;
+            border: 2px solid rgba(255,255,255,0.3);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+
+        .main-cta:hover {
+            background: rgba(255,255,255,0.25);
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+        }
+
+        .particles {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .particle {
+            position: absolute;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            animation: float 20s infinite linear;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { transform: translateY(-100vh) rotate(360deg); opacity: 0; }
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 80px 20px;
+        }
+
+        .section {
+            margin-bottom: 100px;
+        }
+
+        .section-title {
+            font-size: 3rem;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 3rem;
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: start;
+        }
+
+        .content-card {
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(20px);
+            padding: 40px;
+            border-radius: 24px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+            border: 1px solid rgba(255,255,255,0.2);
+            transition: all 0.4s ease;
+        }
+
+        .content-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 30px 80px rgba(0,0,0,0.2);
+        }
+
+        .card-title {
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            color: var(--text-dark);
+        }
+
+        .features-showcase {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+
+        .feature-item {
+            text-align: center;
+            padding: 30px 20px;
+            background: rgba(255,255,255,0.9);
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .feature-item:hover {
+            transform: scale(1.05);
+        }
+
+        .feature-icon {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            background: var(--secondary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            display: block;
+        }
+
+        .secondary-cta {
+            background: var(--secondary-gradient);
+            color: white;
+            padding: 25px 60px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 50px;
+            display: inline-block;
+            margin: 30px auto;
+            transition: all 0.3s ease;
+            box-shadow: 0 15px 35px rgba(245, 87, 108, 0.4);
+        }
+
+        .secondary-cta:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 25px 50px rgba(245, 87, 108, 0.5);
+        }
+
+        .pricing-table {
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(20px);
+            border-radius: 24px;
+            padding: 50px;
+            margin: 50px 0;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .price-tier {
+            text-align: center;
+            padding: 30px;
+            border: 2px solid rgba(102, 126, 234, 0.2);
+            border-radius: 16px;
+            transition: all 0.3s ease;
+        }
+
+        .price-tier:hover {
+            border-color: var(--accent);
+            transform: translateY(-5px);
+        }
+
+        .price-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--accent);
+            margin: 10px 0;
+        }
+
+        footer {
+            background: rgba(44, 62, 80, 0.95);
+            backdrop-filter: blur(20px);
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+            margin-top: 100px;
+        }
+
+        @media (max-width: 768px) {
+            .content-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            .container {
+                padding: 40px 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .main-cta {
+                padding: 16px 30px;
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Animated particles -->
+    <div class="particles" id="particles"></div>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>🔥 Webcams en Vivo 2026</h1>
+            <p class="hero-subtitle">La guía definitiva de entretenimiento adulto interactivo con las mejores plataformas en español</p>
+            <a href="https://es.yonicam.com/" class="main-cta" target="_blank" rel="noopener noreferrer">
+                🎬 Entrar Ahora a Yonicam
+            </a>
+        </div>
+    </section>
+
+    <div class="container">
+        <section class="section">
+            <h2 class="section-title">✨ Experiencia Premium</h2>
+            <div class="content-grid">
+                <div class="content-card">
+                    <h3 class="card-title">📱 Optimizado para Móvil</h3>
+                    <p>En 2026, el 87% del tráfico de webcams llega desde smartphones. Plataformas modernas usan streaming adaptativo que funciona perfectamente con 4G/5G, navegación táctil intuitiva y diseños que aprovechan toda la pantalla del dispositivo.</p>
+                    <p><strong>Características clave:</strong></p>
+                    <ul style="margin-left: 20px; margin-top: 10px;">
+                        <li>Zero lag en conexiones medias</li>
+                        <li>Chat optimizado para pulgar</li>
+                        <li>Fullscreen automático</li>
+                    </ul>
+                </div>
+                <div class="content-card">
+                    <h3 class="card-title">🔒 Seguridad Máxima</h3>
+                    <p>Todas las conexiones usan cifrado HTTPS/AES-256. Pagos procesados por gateways especializados con descripciones discretas en extractos bancarios. Puedes usar alias completamente anónimos.</p>
+                    <p><em>"Tu privacidad es nuestra prioridad absoluta"</em></p>
+                </div>
+            </div>
+        </section>
+
+        <div class="features-showcase">
+            <div class="feature-item">
+                <span class="feature-icon">🎥</span>
+                <h4>HD Streaming</h4>
+                <p>Calidad adaptativa hasta 1080p60</p>
+            </div>
+            <div class="feature-item">
+                <span class="feature-icon">🗣️</span>
+                <h4>Chat en Vivo</h4>
+                <p>Interacción directa en tiempo real</p>
+            </div>
+            <div class="feature-item">
+                <span class="feature-icon">🌍</span>
+                <h4>Modelos Españolas</h4>
+                <p>Latina, española, catalana...</p>
+            </div>
+            <div class="feature-item">
+                <span class="feature-icon">💰</span>
+                <h4>Desde 0.99€/min</h4>
+                <p>Shows privados económicos</p>
+            </div>
+            <div class="feature-item">
+                <span class="feature-icon">⭐</span>
+                <h4>24/7 Disponible</h4>
+                <p>Miles de salas siempre abiertas</p>
+            </div>
+            <div class="feature-item">
+                <span class="feature-icon">❤️</span>
+                <h4>Favoritos</h4>
+                <p>Guarda tus modelos preferidas</p>
+            </div>
+        </div>
+
+        <section class="section">
+            <div class="pricing-table">
+                <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 2rem;">💎 Opciones Flexibles</h2>
+                <div class="pricing-grid">
+                    <div class="price-tier">
+                        <h4>Explorar</h4>
+                        <div class="price-number">GRATIS</div>
+                        <p>Salas públicas ilimitadas</p>
+                    </div>
+                    <div class="price-tier">
+                        <h4>Interactivo</h4>
+                        <div class="price-number">1-5€</div>
+                        <p>Propinas y metas de show</p>
+                    </div>
+                    <div class="price-tier">
+                        <h4>Privado</h4>
+                        <div class="price-number">0.99€+/min</div>
+                        <p>Sesiones 1x1 personalizadas</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <a href="https://es.yonicam.com/" class="secondary-cta" target="_blank" rel="noopener noreferrer">
+            🚀 Comenzar Experiencia en Vivo
+        </a>
+
+        <section class="section">
+            <h2 class="section-title">📊 Por qué las webcams dominan 2026</h2>
+            <div style="background: rgba(255,255,255,0.9); padding: 40px; border-radius: 24px; box-shadow: 0 20px 60px rgba(0,0,0,0.15);">
+                <p style="font-size: 1.3rem; text-align: center; max-width: 800px; margin: 0 auto 2rem;">
+                    Las webcams en vivo representan el <strong>65% del tráfico adulto móvil</strong> porque ofrecen algo único: <em>autenticidad inmediata</em>. Cada sesión es diferente porque depende de la química real entre modelo y espectador.
+                </p>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; margin-top: 2rem;">
+                    <div style="text-align: center;">
+                        <div style="font-size: 3rem; font-weight: 800; color: var(--accent);">87%</div>
+                        <div>Tráfico móvil</div>
+                    </div>
+                    <div style="text-align: center;">
+                        <div style="font-size: 3rem; font-weight: 800; color: var(--accent);">24/7</div>
+                        <div>Salas activ
